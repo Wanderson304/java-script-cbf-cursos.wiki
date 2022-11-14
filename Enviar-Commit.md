@@ -13,4 +13,4 @@ abaixo para configurar o GIT em seu projeto:
 
 **Digite:**  _git add ._ <br>
 **Digite:**  _git commit -m "Titulo do seu commit"_ <br>
-**Digite:**  _git push -u origin master_ <br>
+**Digite:**  _git push -u origin master_ [[ aqui vai o endereço do seu Githu // endereço do projeto ]]<br>
