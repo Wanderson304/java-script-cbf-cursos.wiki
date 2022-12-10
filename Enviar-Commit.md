@@ -11,6 +11,7 @@ abaixo para configurar o GIT em seu projeto:
 
 **Para enviar commit de qualquer repositório já configurado faça o seguinte:**
 
+**Digite:**  _git init ._ <br>
 **Digite:**  _git add ._ <br>
 **Digite:**  _git commit -m "Titulo do seu commit"_ <br>
 **Digite:**  _git remote add origin [[ Aqui vai o endereço do seu repositório]] <br>
